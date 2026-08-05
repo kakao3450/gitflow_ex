@@ -1,2 +1,3 @@
 2. develop 브랜치 생성
 2.1 develop 내용 추가
+4 feature 브랜치 머지 완료
