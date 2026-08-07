@@ -1,2 +1,0 @@
-7. hotfix 진행
-8. hotfix 완료 후 main 병합
